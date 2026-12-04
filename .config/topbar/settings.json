@@ -46,13 +46,10 @@
         }
     },
     "lockscreen": {
-        "battery": true,
-        "buttons": true,
-        "clock": true,
-        "icon": true,
-        "shadows": false,
-        "username": true,
-        "wallpaper": "~/Pictures/hardcoding/zaki-aby-general-shot.jpg"
+        "options": {
+          "wallpaper": "~/Pictures/hardcoding/zaki-aby-general-shot.jpg",
+          "shadows": false
+        }
     },
     "notifications": {
         "enabled": true,
