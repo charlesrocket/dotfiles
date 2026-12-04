@@ -72,8 +72,8 @@ bind = SUPER,d,spawn,quickshell -c topbar ipc call main launcher
 bind = SUPER,r,spawn,quickshell -c topbar ipc call main logout
 bind = SUPER,s,spawn,quickshell -c topbar ipc call main settings
 
-#bind = SUPER,n,spawn,quickshell -c topbar ipc call bar hide
-#bind = SUPER,m,spawn,quickshell -c topbar ipc call bar reveal
+#bind = SUPER,n,spawn,quickshell -c topbar ipc call main hideAllBars
+#bind = SUPER,m,spawn,quickshell -c topbar ipc call main revealAllBars
 
 bind = NONE,XF86MonBrightnessUp,spawn,backlight +
 bind = NONE,XF86MonBrightnessDown,spawn,backlight -
