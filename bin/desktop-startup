@@ -1,12 +1,14 @@
 #!/bin/sh
 
 if test -z "$DBUS_SESSION_BUS_ADDRESS"; then
-	eval "$(dbus-launch --sh-syntax)"
+    eval "$(dbus-launch --sh-syntax)"
 fi
 
-doas service bluetooth stop ubt0 # TMP
 dbus-update-activation-environment --all
 
-#dfs daemon >/dev/null 2>&1 &
+log="${XDG_RUNTIME_DIR:?}"
+
+pipewire >/dev/null 2>&1 &
+
 dsbmc-cli -a >/dev/null 2>&1 &
-wait
+doas -n service bluetooth stop ubt0 >/dev/null 2>&1 & # TMP
