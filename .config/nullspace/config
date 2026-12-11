@@ -21,10 +21,9 @@ cmd_f8=
 cmd_f9=
 cmd_f10=
 
-permission = *,*,ask
+security_permissions=true
 space_rule=id:0,layout:float
 
-window_rule=space:1,appid:thunar
 window_rule=space:2,appid:foot,blur:on
 window_rule=space:2,appid:Alacritty,blur:on
 window_rule=space:2,appid:com.mitchellh.ghostty,blur:on
@@ -65,12 +64,11 @@ input_accel_speed=0.6
 input_click_method=-1
 input_scroll_method=-1
 
-wallpaper_path=.local/share/nullspace/wallpaper.ppm
 xwayland=false
 
 bind = SUPER,d,spawn,quickshell -c topbar ipc call main launcher
 bind = SUPER,r,spawn,quickshell -c topbar ipc call main logout
-bind = SUPER,s,spawn,quickshell -c topbar ipc call main settings
+bind = SUPER,s,spawn,quickshell -c topbar ipc call main preferences
 
 #bind = SUPER,n,spawn,quickshell -c topbar ipc call main hideAllBars
 #bind = SUPER,m,spawn,quickshell -c topbar ipc call main revealAllBars
