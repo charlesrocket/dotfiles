@@ -2,7 +2,7 @@
     "general": {
         "configWatch": false,
         "locale": "en_US",
-        "wallpaper": "/home/charlie/Pictures/hardcoding/zaki-aby-fisheye-top-0-064.jpg"
+        "wallpaper": "~/.local/share/nullspace/wallpaper.ppm"
     },
     "appearance": {
         "animDuration": 250,
