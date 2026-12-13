@@ -6,8 +6,6 @@ fi
 
 dbus-update-activation-environment --all
 
-log="${XDG_RUNTIME_DIR:?}"
-
 pipewire >/dev/null 2>&1 &
 
 dsbmc-cli -a >/dev/null 2>&1 &
