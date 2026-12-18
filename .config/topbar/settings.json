@@ -1,20 +1,14 @@
 {
-    "general": {
-        "configWatch": false,
-        "locale": "en_US",
-        "wallpaper": "~/.local/share/nullspace/wallpaper.ppm"
-    },
     "appearance": {
         "animDuration": 250,
         "blur": true,
         "borderWidth": 1,
         "cornerRadius": 8,
         "fontFamily": "Hack Nerd Font",
-        "fontSize": 14
-    },
-    "desktop": {
-        "launcher": true,
-        "osd": true
+        "fontSize": 14,
+        "roundedCorners": true,
+        "shadows": true,
+        "theme": "dark"
     },
     "bar": {
         "dashboard": {
@@ -37,6 +31,7 @@
             "clock": true,
             "jails": true,
             "language": true,
+            "layouts": true,
             "network": true,
             "stats": true,
             "title": true,
@@ -45,10 +40,30 @@
             "workspaces": true
         }
     },
+    "desktop": {
+        "launcher": true,
+        "osd": true
+    },
+    "dock": {
+        "enabled": true,
+        "iconSize": 42
+    },
+    "general": {
+        "configWatch": false,
+        "locale": "en_US",
+        "wallpaper": "~/.local/share/nullspace/wallpaper.ppm"
+    },
     "lockscreen": {
         "options": {
-          "wallpaper": "~/Pictures/hardcoding/zaki-aby-general-shot.jpg",
-          "shadows": false
+            "shadows": false,
+            "wallpaper": "~/Pictures/hardcoding/zaki-aby-general-shot.jpg"
+        },
+        "widgets": {
+            "battery": true,
+            "buttons": true,
+            "clock": true,
+            "icon": true,
+            "username": true
         }
     },
     "notifications": {
@@ -59,6 +74,22 @@
         "codeberg": false,
         "github": false
     },
+    "session": {
+        "background": "#aa202020",
+        "commands": {
+            "hibernate": "acpiconf -s 4",
+            "lock": "quickshell -c topbar ipc call main lock",
+            "logout": "pkill nullspace | pkill mango",
+            "reboot": "shutdown -r now",
+            "shutdown": "poweroff",
+            "suspend": "zzz"
+        },
+        "timeouts": {
+            "display": 690,
+            "screen": 600,
+            "sleep": 3600
+        }
+    },
     "workspaces": {
         "eight": "",
         "five": "",
@@ -67,8 +98,8 @@
         "one": "",
         "seven": "",
         "six": "󰉕",
-        "zero": "",
         "three": "",
-        "two": ""
+        "two": "",
+        "zero": ""
     }
 }
