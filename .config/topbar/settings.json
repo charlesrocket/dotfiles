@@ -5,6 +5,7 @@
         "borderWidth": 1,
         "cornerRadius": 8,
         "fontFamily": "Hack Nerd Font",
+        "wallpaper": "~/.local/share/nullspace/wallpaper.ppm",
         "fontSize": 14,
         "roundedCorners": true,
         "shadows": true,
@@ -50,8 +51,7 @@
     },
     "general": {
         "configWatch": false,
-        "locale": "en_US",
-        "wallpaper": "~/.local/share/nullspace/wallpaper.ppm"
+        "locale": "en_US"
     },
     "lockscreen": {
         "options": {
